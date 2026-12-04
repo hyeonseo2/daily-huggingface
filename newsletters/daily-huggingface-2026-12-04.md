@@ -2,72 +2,72 @@
 
 
 ## Trending Models
-- [Amida-AI/Shikigami-594B-A17B-GGUF](https://huggingface.co/Amida-AI/Shikigami-594B-A17B-GGUF) — ⬇️ 5186 • ❤️ 0 • 📚 trellis
-- [BarBar288/WeatherModel](https://huggingface.co/BarBar288/WeatherModel) — ⬇️ 1009 • ❤️ 1 • 📚 transformers
-- [Thengbeo/titi-bot](https://huggingface.co/Thengbeo/titi-bot) — ⬇️ 701 • ❤️ 1
-- [Amida-AI/Shikigami-26B-A3B-GGUF](https://huggingface.co/Amida-AI/Shikigami-26B-A3B-GGUF) — ⬇️ 515 • ❤️ 0 • 📚 trellis
-- [ChrisR05/t4-semantic-clf-v2](https://huggingface.co/ChrisR05/t4-semantic-clf-v2) — ⬇️ 140 • ❤️ 1 • 📚 pytorch
-- [AtomicChat/Lumine2-GGUF](https://huggingface.co/AtomicChat/Lumine2-GGUF) — ⬇️ 0 • ❤️ 9 • 📚 gguf
-- [themohal/saraiki-speecht5](https://huggingface.co/themohal/saraiki-speecht5) — ⬇️ 2 • ❤️ 0
-- [crymfox/laya-router-opencode-go](https://huggingface.co/crymfox/laya-router-opencode-go) — ⬇️ 1 • ❤️ 0 • 📚 laya
-- [EnesKeremAYDIN/ThermoReply](https://huggingface.co/EnesKeremAYDIN/ThermoReply) — ⬇️ 0 • ❤️ 1
-- [Dohyeon-Lee-02/SkillVLA-checkpoints](https://huggingface.co/Dohyeon-Lee-02/SkillVLA-checkpoints) — ⬇️ 0 • ❤️ 1 • 📚 lerobot
-- [mradermacher/GigaChat3.1-10B-A1.8B-i1-GGUF](https://huggingface.co/mradermacher/GigaChat3.1-10B-A1.8B-i1-GGUF) — ⬇️ 0 • ❤️ 1 • 📚 transformers
-- [csukuangfj2/sherpa-onnx-libs](https://huggingface.co/csukuangfj2/sherpa-onnx-libs) — ⬇️ 0 • ❤️ 1
+- [Vxtzq/Crowd-v1.5](https://huggingface.co/Vxtzq/Crowd-v1.5) — ⬇️ 40545 • ❤️ 6
+- [Xylolabs/Aion-1.0-Instruct-2.3B-GGUF](https://huggingface.co/Xylolabs/Aion-1.0-Instruct-2.3B-GGUF) — ⬇️ 6216 • ❤️ 4 • 📚 gguf
+- [Xylolabs/clairic-flash-GGUF](https://huggingface.co/Xylolabs/clairic-flash-GGUF) — ⬇️ 7256 • ❤️ 1 • 📚 gguf
+- [Xylolabs/Cosmos3-Nano-Text-GGUF](https://huggingface.co/Xylolabs/Cosmos3-Nano-Text-GGUF) — ⬇️ 6317 • ❤️ 1 • 📚 gguf
+- [Xylolabs/Kolibri-1.1-GGUF](https://huggingface.co/Xylolabs/Kolibri-1.1-GGUF) — ⬇️ 6005 • ❤️ 1 • 📚 gguf
+- [Xylolabs/clairic-GGUF](https://huggingface.co/Xylolabs/clairic-GGUF) — ⬇️ 4018 • ❤️ 1 • 📚 gguf
+- [Xylolabs/gemma-4-12B-GGUF](https://huggingface.co/Xylolabs/gemma-4-12B-GGUF) — ⬇️ 2465 • ❤️ 2 • 📚 gguf
+- [Xylolabs/GigaChat4-37B-A4B-GGUF](https://huggingface.co/Xylolabs/GigaChat4-37B-A4B-GGUF) — ⬇️ 2767 • ❤️ 1 • 📚 gguf
+- [Xylolabs/KORMo-Web-11B-GGUF](https://huggingface.co/Xylolabs/KORMo-Web-11B-GGUF) — ⬇️ 2678 • ❤️ 0 • 📚 gguf
+- [Xylolabs/phi-4-GGUF](https://huggingface.co/Xylolabs/phi-4-GGUF) — ⬇️ 1805 • ❤️ 0 • 📚 gguf
+- [Xylolabs/Mistral-7B-Instruct-v0.3-GGUF](https://huggingface.co/Xylolabs/Mistral-7B-Instruct-v0.3-GGUF) — ⬇️ 972 • ❤️ 0 • 📚 gguf
+- [liudev/novel-reranker-gpl-mmbert-v2](https://huggingface.co/liudev/novel-reranker-gpl-mmbert-v2) — ⬇️ 559 • ❤️ 1 • 📚 sentence-transformers
 
 
 
 ## Trending Datasets
-- [Houroux/polymarket-l2-history](https://huggingface.co/Houroux/polymarket-l2-history) — ⬇️ 188743 • ❤️ 4
+- [hf-doc-build/doc-build](https://huggingface.co/hf-doc-build/doc-build) — ⬇️ 342908 • ❤️ 29
+- [57xj5SHr/Tui9DGhp](https://huggingface.co/57xj5SHr/Tui9DGhp) — ⬇️ 244297 • ❤️ 2
 - [i998979/TransitApp](https://huggingface.co/i998979/TransitApp) — ⬇️ 155762 • ❤️ 3
-- [pliny-the-prompter/g0dm0d3](https://huggingface.co/pliny-the-prompter/g0dm0d3) — ⬇️ 43082 • ❤️ 35
 - [Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/Falcon79epok/symbion-multi-ohlcv) — ⬇️ 245374 • ❤️ 0
-- [Battam/training-data-foundation](https://huggingface.co/Battam/training-data-foundation) — ⬇️ 112899 • ❤️ 3
-- [vincewin/CREST_data](https://huggingface.co/vincewin/CREST_data) — ⬇️ 136656 • ❤️ 1
+- [StringFellow/fusion-dw](https://huggingface.co/StringFellow/fusion-dw) — ⬇️ 110338 • ❤️ 1
 - [zhaocharile66/My_Hermes_Dataset](https://huggingface.co/zhaocharile66/My_Hermes_Dataset) — ⬇️ 84413 • ❤️ 1
 - [openalphalab/gdelt-news](https://huggingface.co/openalphalab/gdelt-news) — ⬇️ 35983 • ❤️ 1
 - [l6FG84Ey/bA30fA25](https://huggingface.co/l6FG84Ey/bA30fA25) — ⬇️ 34062 • ❤️ 1
-- [fujiiee/roleplay-bot-data](https://huggingface.co/fujiiee/roleplay-bot-data) — ⬇️ 33246 • ❤️ 1
-- [aisbergpublicorganization/telegram-news-ua-dataset](https://huggingface.co/aisbergpublicorganization/telegram-news-ua-dataset) — ⬇️ 26854 • ❤️ 2
-- [NamHue/pt1c-trang-thai](https://huggingface.co/NamHue/pt1c-trang-thai) — ⬇️ 45309 • ❤️ 0
+- [Shifat2110724169/job-market-intel-corpus](https://huggingface.co/Shifat2110724169/job-market-intel-corpus) — ⬇️ 24796 • ❤️ 2
+- [JoTalbot/octopus-eternal](https://huggingface.co/JoTalbot/octopus-eternal) — ⬇️ 41578 • ❤️ 0
+- [FatUnc6969/lexi-borderland-data](https://huggingface.co/FatUnc6969/lexi-borderland-data) — ⬇️ 37759 • ❤️ 0
+- [agents-course/final-certificates](https://huggingface.co/agents-course/final-certificates) — ⬇️ 5702 • ❤️ 37
 
 
 
 ## Trending Spaces
-- [kandinskylab/Kandinsky-6.0-VSR-Demo](https://huggingface.co/kandinskylab/Kandinsky-6.0-VSR-Demo) — ❤️ 31
-- [TabBioMed/leaderboard](https://huggingface.co/TabBioMed/leaderboard) — ❤️ 19
-- [geniac-prize-physical-ai-competition-2026/capx-leaderboard](https://huggingface.co/geniac-prize-physical-ai-competition-2026/capx-leaderboard) — ❤️ 12
-- [BananaMind/BETU-SLM-Leaderboard](https://huggingface.co/BananaMind/BETU-SLM-Leaderboard) — ❤️ 11
-- [Battam/training-data-foundation](https://huggingface.co/Battam/training-data-foundation) — ❤️ 2
-- [dhanrajpandya/autoarchitect-ai](https://huggingface.co/dhanrajpandya/autoarchitect-ai) — ❤️ 2
-- [projectlosangeles/MIDI-Arranger](https://huggingface.co/projectlosangeles/MIDI-Arranger) — ❤️ 1
-- [raymuz/NLLUniversalProfessionalEditor](https://huggingface.co/raymuz/NLLUniversalProfessionalEditor) — ❤️ 1
+- [TIGER-Lab/MMEB-Leaderboard](https://huggingface.co/TIGER-Lab/MMEB-Leaderboard) — ❤️ 150
+- [geniac-prize-physical-ai-competition-2026/capx-leaderboard](https://huggingface.co/geniac-prize-physical-ai-competition-2026/capx-leaderboard) — ❤️ 13
+- [Metric-AI/ArmBench-LLM](https://huggingface.co/Metric-AI/ArmBench-LLM) — ❤️ 5
 - [qoral-source/living-matrix](https://huggingface.co/qoral-source/living-matrix) — ❤️ 1
-- [khmersongai1110/khmer-sub-ai](https://huggingface.co/khmersongai1110/khmer-sub-ai) — ❤️ 1
-- [SZLHOLDINGS/a11oy](https://huggingface.co/SZLHOLDINGS/a11oy) — ❤️ 1
-- [aidansevildungeon/hedge-desk](https://huggingface.co/aidansevildungeon/hedge-desk) — ❤️ 1
+- [0001AMA/auto_object_annotator_0.0.4](https://huggingface.co/0001AMA/auto_object_annotator_0.0.4) — ❤️ 1
+- [Asking635/bomei-rose-city-v2](https://huggingface.co/Asking635/bomei-rose-city-v2) — ❤️ 1
+- [shensuming/gemini](https://huggingface.co/shensuming/gemini) — ❤️ 0
+- [marshalavi/TradingGuru-Terminal](https://huggingface.co/marshalavi/TradingGuru-Terminal) — ❤️ 0
+- [eustlb/mm-embeds-families](https://huggingface.co/eustlb/mm-embeds-families) — ❤️ 0
+- [ambika6/MACHINE_LEARNING](https://huggingface.co/ambika6/MACHINE_LEARNING) — ❤️ 0
+- [NRoule/AI](https://huggingface.co/NRoule/AI) — ❤️ 0
+- [JohnnyGeorge/neurips26-2606.23993-repro](https://huggingface.co/JohnnyGeorge/neurips26-2606.23993-repro) — ❤️ 0
 
 
 
 ## Latest Papers
-- [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://huggingface.co/papers/2612.04362) — 👍 172
-- [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://huggingface.co/papers/2612.03900) — 👍 61
-- [Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding](https://huggingface.co/papers/2612.04349) — 👍 59
-- [WAMderer: Spatially Grounded World-Action Model for Coherent Traversals](https://huggingface.co/papers/2612.04359) — 👍 40
-- [DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory](https://huggingface.co/papers/2612.04169) — 👍 40
-- [JeVLM: System 1.5 Made Easy for VLMs](https://huggingface.co/papers/2612.04177) — 👍 20
-- [Native Autoregressive Few-step Video Diffusion Model](https://huggingface.co/papers/2612.04334) — 👍 19
-- [Rover: Interaction-Preserving Video Reshooting](https://huggingface.co/papers/2612.04354) — 👍 11
-- [PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](https://huggingface.co/papers/2612.04209) — 👍 11
-- [Synchro: Learning a Unified Video World Model with View-Time Autoregression](https://huggingface.co/papers/2612.04228) — 👍 10
-- [Crashtral: A Foundation Model for Full-Vehicle Crash Simulation](https://huggingface.co/papers/2612.04257) — 👍 6
-- [PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction](https://huggingface.co/papers/2612.03790) — 👍 5
+- [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086) — 👍 71
+- [Agentic Geometric Perception](https://huggingface.co/papers/2612.06322) — 👍 48
+- [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://huggingface.co/papers/2612.05163) — 👍 35
+- [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524) — 👍 34
+- [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://huggingface.co/papers/2612.05396) — 👍 29
+- [Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](https://huggingface.co/papers/2612.06137) — 👍 25
+- [ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://huggingface.co/papers/2612.05986) — 👍 21
+- [AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition](https://huggingface.co/papers/2612.05439) — 👍 21
+- [Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?](https://huggingface.co/papers/2612.05675) — 👍 20
+- [TensorLean: Formal Verification of Production GPU Kernels](https://huggingface.co/papers/2612.05654) — 👍 10
+- [Compatible Multimodal Continual Learning Across Model Upgrades](https://huggingface.co/papers/2612.05233) — 👍 10
+- [RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine](https://huggingface.co/papers/2612.05501) — 👍 8
 
 
 
 ## Latest Blogs
-- [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) — 👍 7
-- [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — 👍 17
-- [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) — 👍 32
+- [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — 👍 110
+- [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) — 👍 13
+- [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — 👍 23
+- [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) — 👍 34
 - [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench) — 👍 8
-- [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) — 👍 15
